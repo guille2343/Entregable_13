@@ -1,0 +1,73 @@
+.inputBox {
+    position: relative;
+    margin: 20px 0;
+    width: 300px;
+  }
+
+  .inputBox input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    outline: none;
+  }
+
+  .inputBox label {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    color: #555;
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.3s ease all;
+    background: #fff;
+    padding: 0 4px;
+  }
+
+  .inputBox input:focus + label,
+  .inputBox input:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 8px;
+    font-size: 13px;
+    color: #000;
+  }
+
+  .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container .container-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    width: 500px;
+  }
+
+  .container .button-container{
+    display: flex;
+    gap: 15px;
+    }
+
+  .container .button-container button{
+    background-color: green;
+    color: white;
+    padding: 5px 5px;
+    border: 1px solid green;
+    border-radius: 5px;
+    width: 50px;
+    height: 30px;
+    transition: 0.5s ease all;
+  }
+
+  .container .button-container button:hover{
+    background-color: blue;
+    border-radius: 1px solid blue;
+    /*width: 55px;
+    height: 35px;*/
+}
